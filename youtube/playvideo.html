@@ -3,28 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Play Video </title>
+    <title>Play Video | VidTube</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <nav class="flex-div">
         <div class="nav-left flex-div">
-            <img src="images/menu.jpg" alt="menu" class="menu-icon">
-            <img src="" alt="VidTube" class="logo">
+            <a href="index.html" class="logo">VidTube</a>
         </div>
         <div class="nav-middle flex-div">
 
             <div class="search-box flex-div">
-                <input type="text" placeholder="Search">
-                <img src="images/search.png" alt="search">
+                <input type="text" placeholder="Search" aria-label="Search">
+                <span aria-hidden="true">&#128269;</span>
             </div>
-            <img src="images/voicesearch.png" class="mic-icon" alt="mic">
+            <span class="mic-icon" role="img" aria-label="Voice search">&#127908;</span>
         </div>
         <div class="nav-right flex-div">
-            <img src="images/upload.png" alt="upload">
-            <img src="images/more.png" alt="more">
-            <img src="images/notification.png" alt="notification">
+            <span class="toolbar-icon" role="img" aria-label="Upload">&#8679;</span>
+            <span class="toolbar-icon" role="img" aria-label="More options">&#8942;</span>
+            <span class="toolbar-icon" role="img" aria-label="Notifications">&#128276;</span>
             <img src="images/BTEUP LOGO.jpg" alt="jack" class="user-icon">
         </div>
     </nav>
@@ -32,24 +31,25 @@
     <div class="container play-container">
         <div class="row">
             <div class="play-video">
-                <video controls autoplay>
-                    <source src="videos/5.mp4">
-                </video>
+                <figure class="video-preview">
+                    <video poster="images/Home.png" aria-label="Tutorial preview"></video>
+                    <figcaption>The original tutorial recording is unavailable.</figcaption>
+                </figure>
 
                 <div class="tags">
-                    <a href="">#Coding</a>
-                    <a href="">#HTML</a>
-                    <a href="">#CSS</a>
-                    <a href="">#JavaScript</a>
+                    <span>#Coding</span>
+                    <span>#HTML</span>
+                    <span>#CSS</span>
+                    <span>#JavaScript</span>
                 </div>
                 <h3>Best Youtube Channel To Learn Web Development</h3>
                 <div class="play-video-info">
                     <p>1226 Views &bull; 2 days ago</p>
                     <div>
-                        <a href=""><img src="images/like.jpg" alt="">874</a>
-                        <a href=""><img src="images/dislike.jpg" alt="">35</a>
-                        <a href=""><img src="images/share.jpg" alt="">Share</a>
-                        <a href=""><img src="images/save.jpg" alt="">Save</a>
+                        <span>874 likes</span>
+                        <span>35 dislikes</span>
+                        <span>Share</span>
+                        <span>Save</span>
                     </div>
                 </div>
                 <hr>
@@ -77,12 +77,10 @@
                             <h3>Aditya Pratap Vishwakarma <span>2 days ago</span></h3>
                             <p>A global computer network providing a variety of information and communication facilities, consisting of interconnected networks using standardized comunication protocols.</p>
                             <div class="comment-action">
-                                <img src="images/like.png" alt="like">
-                                <span>234</span>
-                                <img src="images/dislike.png" alt="dislike">
-                                <span>23</span>
+                                <span>234 likes</span>
+                                <span>23 dislikes</span>
                                 <span>Reply</span>
-                                <a href="">All Reply</a>
+                                <span>All Reply</span>
                             </div>
                         </div>
                     </div>
@@ -92,12 +90,10 @@
                             <h3>Aditya Pratap Vishwakarma <span>2 days ago</span></h3>
                             <p>A global computer network providing a variety of information and communication facilities, consisting of interconnected networks using standardized comunication protocols.</p>
                             <div class="comment-action">
-                                <img src="images/like.png" alt="like">
-                                <span>234</span>
-                                <img src="images/dislike.png" alt="dislike">
-                                <span>23</span>
+                                <span>234 likes</span>
+                                <span>23 dislikes</span>
                                 <span>Reply</span>
-                                <a href="">All Reply</a>
+                                <span>All Reply</span>
                             </div>
                         </div>
                     </div>
@@ -109,81 +105,81 @@
             <div class="right-sidebar">
 
                 <div class="side-video-list">
-                    <a href="" class="small-thumbnail" ><img src="images/WinPowershell.png" alt=""></a>
+                    <div class="small-thumbnail"><img src="images/WinPowershell.png" alt=""></div>
                     <div class="vid-info">
-                        <a href="">Best coding plateform codewithaditya.bsite.net</a>
+                        <span class="video-title">Best coding plateform codewithaditya.bsite.net</span>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
                 </div>
                 <div class="side-video-list">
-                    <a href="" class="small-thumbnail" ><img src="images/WinPowershell.png" alt=""></a>
+                    <div class="small-thumbnail"><img src="images/WinPowershell.png" alt=""></div>
                     <div class="vid-info">
-                        <a href="">Best coding plateform codewithaditya.bsite.net</a>
+                        <span class="video-title">Best coding plateform codewithaditya.bsite.net</span>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
                 </div>
                 <div class="side-video-list">
-                    <a href="" class="small-thumbnail" ><img src="images/skype no..png" alt=""></a>
+                    <div class="small-thumbnail"><img src="images/skype no..png" alt=""></div>
                     <div class="vid-info">
-                        <a href="">Best coding plateform codewithaditya.bsite.net</a>
+                        <span class="video-title">Best coding plateform codewithaditya.bsite.net</span>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
                 </div>
                 <div class="side-video-list">
-                    <a href="" class="small-thumbnail" ><img src="images/WinPowershell.png" alt=""></a>
+                    <div class="small-thumbnail"><img src="images/WinPowershell.png" alt=""></div>
                     <div class="vid-info">
-                        <a href="">Best coding plateform codewithaditya.bsite.net</a>
+                        <span class="video-title">Best coding plateform codewithaditya.bsite.net</span>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
                 </div>
                 <div class="side-video-list">
-                    <a href="" class="small-thumbnail" ><img src="images/Home.png" alt=""></a>
+                    <div class="small-thumbnail"><img src="images/Home.png" alt=""></div>
                     <div class="vid-info">
-                        <a href="">Best coding plateform codewithaditya.bsite.net</a>
+                        <span class="video-title">Best coding plateform codewithaditya.bsite.net</span>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
                 </div>
                 <div class="side-video-list">
-                    <a href="" class="small-thumbnail" ><img src="images/Home.png" alt=""></a>
+                    <div class="small-thumbnail"><img src="images/Home.png" alt=""></div>
                     <div class="vid-info">
-                        <a href="">Best coding plateform codewithaditya.bsite.net</a>
+                        <span class="video-title">Best coding plateform codewithaditya.bsite.net</span>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
                 </div>
                 <div class="side-video-list">
-                    <a href="" class="small-thumbnail" ><img src="images/WinPowershell.png" alt=""></a>
+                    <div class="small-thumbnail"><img src="images/WinPowershell.png" alt=""></div>
                     <div class="vid-info">
-                        <a href="">Best coding plateform codewithaditya.bsite.net</a>
+                        <span class="video-title">Best coding plateform codewithaditya.bsite.net</span>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
                 </div>
                 <div class="side-video-list">
-                    <a href="" class="small-thumbnail" ><img src="images/WinPowershell.png" alt=""></a>
+                    <div class="small-thumbnail"><img src="images/WinPowershell.png" alt=""></div>
                     <div class="vid-info">
-                        <a href="">Best coding plateform codewithaditya.bsite.net</a>
+                        <span class="video-title">Best coding plateform codewithaditya.bsite.net</span>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
                 </div>
                 <div class="side-video-list">
-                    <a href="" class="small-thumbnail" ><img src="images/Capture.PNG" alt=""></a>
+                    <div class="small-thumbnail"><img src="images/Capture.PNG" alt=""></div>
                     <div class="vid-info">
-                        <a href="">Best coding plateform codewithaditya.bsite.net</a>
+                        <span class="video-title">Best coding plateform codewithaditya.bsite.net</span>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
                 </div>
                 <div class="side-video-list">
-                    <a href="" class="small-thumbnail" ><img src="images/my first java code for Hello World.png" alt=""></a>
+                    <div class="small-thumbnail"><img src="images/my first java code for Hello World.png" alt=""></div>
                     <div class="vid-info">
-                        <a href="">Best coding plateform codewithaditya.bsite.net</a>
+                        <span class="video-title">Best coding plateform codewithaditya.bsite.net</span>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>

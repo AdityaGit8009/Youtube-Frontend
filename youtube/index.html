@@ -3,53 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Youtube</title>
+    <title>VidTube</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <nav class="flex-div">
         <div class="nav-left flex-div">
-            <img src="images/menu.jpg" alt="menu" class="menu-icon">
-            <img src="" alt="VidTube" class="logo">
+            <button type="button" class="menu-icon" aria-label="Toggle sidebar" aria-controls="sidebar" aria-expanded="true">&#9776;</button>
+            <a href="index.html" class="logo">VidTube</a>
         </div>
         <div class="nav-middle flex-div">
 
             <div class="search-box flex-div">
-                <input type="text" placeholder="Search">
-                <img src="images/search.png" alt="search">
+                <input type="text" placeholder="Search" aria-label="Search">
+                <span aria-hidden="true">&#128269;</span>
             </div>
-            <img src="images/voicesearch.png" class="mic-icon" alt="mic">
+            <span class="mic-icon" role="img" aria-label="Voice search">&#127908;</span>
         </div>
         <div class="nav-right flex-div">
-            <img src="images/upload.png" alt="upload">
-            <img src="images/more.png" alt="more">
-            <img src="images/notification.png" alt="notification">
-            <img src="images/jack.png" alt="jack" class="user-icon">
+            <span class="toolbar-icon" role="img" aria-label="Upload">&#8679;</span>
+            <span class="toolbar-icon" role="img" aria-label="More options">&#8942;</span>
+            <span class="toolbar-icon" role="img" aria-label="Notifications">&#128276;</span>
+            <span class="avatar user-icon" role="img" aria-label="Jack">J</span>
         </div>
     </nav>
 
     <!-- sidebar -->
 
-    <div class="sidebar">
+    <div class="sidebar" id="sidebar">
         <div class="shortcut-links">
-            <a href=""><img src="images/home.jpg" alt="h"><p>Home</p></a>
-            <a href=""><img src="images/Explore.jpg" alt="e"><p>Explore</p></a>
-            <a href=""><img src="images/Subscription.jpg" alt="s"><p>Subscription</p></a>
-            <a href=""><img src="images/Library.jpg" alt="l"><p>Library</p></a>
-            <a href=""><img src="images/history.jpg" alt="h"><p>history</p></a>
-            <a href=""><img src="images/playlist.jpg" alt="p"><p>playlist</p></a>
-            <a href=""><img src="images/Message.jpg" alt="m"><p>Messages</p></a>
-            <a href=""><img src="images/show-more.jpg" alt="sm"><p>Show More</p></a>
+            <a href="index.html" class="sidebar-item" aria-label="Home"><span class="shortcut-icon" aria-hidden="true">&#8962;</span><p>Home</p></a>
+            <div class="sidebar-item"><span class="shortcut-icon" aria-hidden="true">&#9737;</span><p>Explore</p></div>
+            <div class="sidebar-item"><span class="shortcut-icon" aria-hidden="true">&#9734;</span><p>Subscription</p></div>
+            <div class="sidebar-item"><span class="shortcut-icon" aria-hidden="true">&#9636;</span><p>Library</p></div>
+            <div class="sidebar-item"><span class="shortcut-icon" aria-hidden="true">&#8634;</span><p>history</p></div>
+            <div class="sidebar-item"><span class="shortcut-icon" aria-hidden="true">&#9835;</span><p>playlist</p></div>
+            <div class="sidebar-item"><span class="shortcut-icon" aria-hidden="true">&#9993;</span><p>Messages</p></div>
+            <div class="sidebar-item"><span class="shortcut-icon" aria-hidden="true">&#8964;</span><p>Show More</p></div>
             <hr>
         </div>
         <div class="subscribe-list">
             <h3>SUBSCRIBED</h3>
-            <a href=""><img src="images/show-more.jpg" alt="Aditya"><p>A</p></a>
-            <a href=""><img src="images/show-more.jpg" alt="abhi"><p>ab</p></a>
-            <a href=""><img src="images/show-more.jpg" alt="ankit"><p>a</p></a>
-            <a href=""><img src="images/show-more.jpg" alt="shani"><p>s</p></a>
-            <a href=""><img src="images/show-more.jpg" alt="sanjay"><p>s</p></a>
+            <div class="sidebar-item"><span class="avatar" aria-hidden="true">A</span><p>Aditya</p></div>
+            <div class="sidebar-item"><span class="avatar" aria-hidden="true">A</span><p>Abhi</p></div>
+            <div class="sidebar-item"><span class="avatar" aria-hidden="true">A</span><p>Ankit</p></div>
+            <div class="sidebar-item"><span class="avatar" aria-hidden="true">S</span><p>Shani</p></div>
+            <div class="sidebar-item"><span class="avatar" aria-hidden="true">S</span><p>Sanjay</p></div>
         </div>
     </div>
 
@@ -62,110 +62,110 @@
 
         <div class="list-container">
             <div class="vid-list">
-                <a href="playvideo.html"><img src="images/Home.png" class="thumbnail" alt=""></a>
+                <a href="playvideo.html" aria-label="Open tutorial"><img src="images/Home.png" class="thumbnail" alt=""></a>
                 <div class="flex-div">
-                    <img src="images/aditya.png" alt="aditya">
+                    <span class="avatar" aria-hidden="true">A</span>
                     <div class="vid-info">
-                        <a href="">Best coding plateform  codewithaditya.bsite.net</a>
+                        <a href="playvideo.html">Best coding plateform  codewithaditya.bsite.net</a>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
                 </div>
             </div>
             <div class="vid-list">
-                <a href=""><img src="images/Home.png" class="thumbnail" alt=""></a>
+                <a href="playvideo.html" aria-label="Open tutorial"><img src="images/Home.png" class="thumbnail" alt=""></a>
                 <div class="flex-div">
-                    <img src="images/aditya.png" alt="aditya">
+                    <span class="avatar" aria-hidden="true">A</span>
                     <div class="vid-info">
-                        <a href="">Best coding plateform  codewithaditya.bsite.net</a>
+                        <a href="playvideo.html">Best coding plateform  codewithaditya.bsite.net</a>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
                 </div>
             </div>
             <div class="vid-list">
-                <a href=""><img src="images/Home.png" class="thumbnail" alt=""></a>
+                <a href="playvideo.html" aria-label="Open tutorial"><img src="images/Home.png" class="thumbnail" alt=""></a>
                 <div class="flex-div">
-                    <img src="images/aditya.png" alt="aditya">
+                    <span class="avatar" aria-hidden="true">A</span>
                     <div class="vid-info">
-                        <a href="">Best coding plateform  codewithaditya.bsite.net</a>
+                        <a href="playvideo.html">Best coding plateform  codewithaditya.bsite.net</a>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
                 </div>
             </div>
             <div class="vid-list">
-                <a href=""><img src="images/Home.png" class="thumbnail" alt=""></a>
+                <a href="playvideo.html" aria-label="Open tutorial"><img src="images/Home.png" class="thumbnail" alt=""></a>
                 <div class="flex-div">
-                    <img src="images/aditya.png" alt="aditya">
+                    <span class="avatar" aria-hidden="true">A</span>
                     <div class="vid-info">
-                        <a href="">Best coding plateform  codewithaditya.bsite.net</a>
+                        <a href="playvideo.html">Best coding plateform  codewithaditya.bsite.net</a>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
                 </div>
             </div>
             <div class="vid-list">
-                <a href=""><img src="images/Home.png" class="thumbnail" alt=""></a>
+                <a href="playvideo.html" aria-label="Open tutorial"><img src="images/Home.png" class="thumbnail" alt=""></a>
                 <div class="flex-div">
-                    <img src="images/aditya.png" alt="aditya">
+                    <span class="avatar" aria-hidden="true">A</span>
                     <div class="vid-info">
-                        <a href="">Best coding plateform  codewithaditya.bsite.net</a>
+                        <a href="playvideo.html">Best coding plateform  codewithaditya.bsite.net</a>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
                 </div>
             </div>
             <div class="vid-list">
-                <a href=""><img src="images/Home.png" class="thumbnail" alt=""></a>
+                <a href="playvideo.html" aria-label="Open tutorial"><img src="images/Home.png" class="thumbnail" alt=""></a>
                 <div class="flex-div">
-                    <img src="images/aditya.png" alt="aditya">
+                    <span class="avatar" aria-hidden="true">A</span>
                     <div class="vid-info">
-                        <a href="">Best coding plateform  codewithaditya.bsite.net</a>
+                        <a href="playvideo.html">Best coding plateform  codewithaditya.bsite.net</a>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
                 </div>
             </div>
             <div class="vid-list">
-                <a href=""><img src="images/Home.png" class="thumbnail" alt=""></a>
+                <a href="playvideo.html" aria-label="Open tutorial"><img src="images/Home.png" class="thumbnail" alt=""></a>
                 <div class="flex-div">
-                    <img src="images/aditya.png" alt="aditya">
+                    <span class="avatar" aria-hidden="true">A</span>
                     <div class="vid-info">
-                        <a href="">Best coding plateform  codewithaditya.bsite.net</a>
+                        <a href="playvideo.html">Best coding plateform  codewithaditya.bsite.net</a>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
                 </div>
             </div>
             <div class="vid-list">
-                <a href=""><img src="images/Home.png" class="thumbnail" alt=""></a>
+                <a href="playvideo.html" aria-label="Open tutorial"><img src="images/Home.png" class="thumbnail" alt=""></a>
                 <div class="flex-div">
-                    <img src="images/aditya.png" alt="aditya">
+                    <span class="avatar" aria-hidden="true">A</span>
                     <div class="vid-info">
-                        <a href="">Best coding plateform  codewithaditya.bsite.net</a>
+                        <a href="playvideo.html">Best coding plateform  codewithaditya.bsite.net</a>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
                 </div>
             </div>
             <div class="vid-list">
-                <a href=""><img src="images/Home.png" class="thumbnail" alt=""></a>
+                <a href="playvideo.html" aria-label="Open tutorial"><img src="images/Home.png" class="thumbnail" alt=""></a>
                 <div class="flex-div">
-                    <img src="images/aditya.png" alt="aditya">
+                    <span class="avatar" aria-hidden="true">A</span>
                     <div class="vid-info">
-                        <a href="">Best coding plateform  codewithaditya.bsite.net</a>
+                        <a href="playvideo.html">Best coding plateform  codewithaditya.bsite.net</a>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
                 </div>
             </div>
             <div class="vid-list">
-                <a href=""><img src="images/Home.png" class="thumbnail" alt=""></a>
+                <a href="playvideo.html" aria-label="Open tutorial"><img src="images/Home.png" class="thumbnail" alt=""></a>
                 <div class="flex-div">
-                    <img src="images/aditya.png" alt="aditya">
+                    <span class="avatar" aria-hidden="true">A</span>
                     <div class="vid-info">
-                        <a href="">Best coding plateform  codewithaditya.bsite.net</a>
+                        <a href="playvideo.html">Best coding plateform  codewithaditya.bsite.net</a>
                         <p>Codiwithaditya.0507</p>
                         <p>15k Views &bull; 2 days</p>
                     </div>
