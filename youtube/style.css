@@ -74,6 +74,10 @@ nav{
     border-radius: 25px;
 
 }
+.nav-middle .search-box:focus-within{
+    outline: 2px solid #225ea8;
+    outline-offset: 2px;
+}
 .nav-middle .search-box input{
     width: 400px;
     border: 0;
