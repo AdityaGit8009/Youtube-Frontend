@@ -2,6 +2,8 @@
 
 VidTube is a static YouTube-style interface built with HTML, CSS and JavaScript. The home feed has a collapsible desktop sidebar. Each tutorial card opens the same watch page, where the mockup shows the publisher, comments and related videos. The VidTube link takes you back to the feed.
 
+[Open the live demo on Vercel](https://adityagit-vidtube-frontend.vercel.app)
+
 ## Preview locally
 
 Open the root `index.html` in a browser, or run the following command from the repository root with Python 3 installed.
